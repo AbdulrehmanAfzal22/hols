@@ -1,0 +1,1 @@
+export default function BrandLogo({className=''}){return <img className={`hood-logo ${className}`} src="/assets/brand/hols-wordmark.png" alt="HOLS by Sana Zubair" width="615" height="253" decoding="async"/>;}
