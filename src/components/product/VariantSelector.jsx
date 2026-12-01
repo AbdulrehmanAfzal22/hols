@@ -5,8 +5,7 @@ export default function VariantSelector({options,allVariants=[],colourSwatches=[
 
   return <div className="product-variant-selector">
     {options.colours.length>0&&<fieldset className="product-color-selector"><legend>Colour <span>{options.colour}</span></legend><div className="product-color-selector__options">{colorOptions.map(([color,variant])=><button key={color} type="button" className={options.colour===color?'is-selected':''} title={color} aria-label={`Choose ${color} colour`} aria-pressed={options.colour===color} onClick={()=>onColorChange(color)}><span style={{'--variant-swatch':variant?.color_hex||'#d8d2c9'}}/></button>)}</div></fieldset>}
-    {options.variants[0]?.size==='Size pending'&&<p>Measurements to be confirmed.</p>}
-    {options.variants.some(variant=>variant.size!=='Size pending')&&<fieldset className="product-size-selector"><legend>Size <span>{size||'Select a size'}</span></legend><div className="product-size-selector__options">{options.variants.map(variant=>{
+    {options.variants.some(variant=>variant.size?.trim())&&<fieldset className="product-size-selector"><legend>Size <span>{size||'Select a size'}</span></legend><div className="product-size-selector__options">{options.variants.filter(variant=>variant.size?.trim()).map(variant=>{
       return <button key={variant.id} type="button" className={`${size===variant.size?'is-selected':''}`} aria-pressed={size===variant.size} aria-label={`${variant.size}`} onClick={()=>onSizeChange(variant.size)}>{variant.size}</button>;
     })}</div></fieldset>}
   </div>;

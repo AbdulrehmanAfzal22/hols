@@ -1,6 +1,5 @@
 import {useProducts} from '../hooks/useProducts';
 import AbayaShowcase from '../components/AbayaShowcase';
-import InstagramPostEmbeds from '../components/InstagramPostEmbeds';
 import LuxuryHero from '../components/LuxuryHero';
 import WhyChooseUs from '../components/WhyChooseUs';
 import LuxuryNewsletter from '../components/LuxuryNewsletter';
@@ -23,7 +22,6 @@ export default function Home(){
     <WhyChooseUs/>
     <HomeProductSection id="new-arrivals" title={<>New <em>Arrivals.</em></>} products={newest} {...shared} emptyText="Product photos and details are coming soon."/>
     {products.length>0&&<CustomerReviews/>}
-    {products.length>0&&<InstagramPostEmbeds products={products}/>}
     <LuxuryNewsletter/>
   </>;
 }

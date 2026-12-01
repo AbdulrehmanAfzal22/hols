@@ -30,7 +30,42 @@
           "id": "hols-navy-abaya-with-embroidered-cuffs-preview",
           "color": "Navy",
           "color_hex": "#172146",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-52-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-54-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-56-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-58-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-navy-abaya-with-embroidered-cuffs-60-preview",
+          "color": "Navy",
+          "color_hex": "#172146",
+          "size": "60",
           "active": true
         }
       ]
@@ -65,7 +100,42 @@
           "id": "hols-black-floral-panel-abaya-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-floral-panel-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-floral-panel-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-floral-panel-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-floral-panel-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-floral-panel-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ]
@@ -100,7 +170,42 @@
           "id": "hols-copper-abaya-with-trimmed-cuffs-preview",
           "color": "Copper",
           "color_hex": "#a35736",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-52-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-54-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-56-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-58-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-copper-abaya-with-trimmed-cuffs-60-preview",
+          "color": "Copper",
+          "color_hex": "#a35736",
+          "size": "60",
           "active": true
         }
       ]
@@ -135,7 +240,42 @@
           "id": "hols-dusty-pink-floral-abaya-preview",
           "color": "Dusty Pink",
           "color_hex": "#b48192",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-dusty-pink-floral-abaya-52-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-dusty-pink-floral-abaya-54-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-dusty-pink-floral-abaya-56-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-dusty-pink-floral-abaya-58-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-dusty-pink-floral-abaya-60-preview",
+          "color": "Dusty Pink",
+          "color_hex": "#b48192",
+          "size": "60",
           "active": true
         }
       ]
@@ -170,7 +310,42 @@
           "id": "hols-classic-black-abaya-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-classic-black-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-classic-black-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-classic-black-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-classic-black-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-classic-black-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ],
@@ -206,7 +381,42 @@
           "id": "hols-black-vine-detail-abaya-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-vine-detail-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-vine-detail-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-vine-detail-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-vine-detail-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-vine-detail-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ]
@@ -241,7 +451,42 @@
           "id": "hols-black-abaya-with-silver-cuffs-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-cuffs-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ]
@@ -276,7 +521,42 @@
           "id": "hols-mauve-abaya-with-scalloped-cuffs-preview",
           "color": "Mauve",
           "color_hex": "#8e625d",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-52-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-54-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-56-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-58-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-mauve-abaya-with-scalloped-cuffs-60-preview",
+          "color": "Mauve",
+          "color_hex": "#8e625d",
+          "size": "60",
           "active": true
         }
       ]
@@ -311,7 +591,42 @@
           "id": "hols-mocha-abaya-with-banded-cuffs-preview",
           "color": "Mocha",
           "color_hex": "#765252",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-52-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-54-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-56-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-58-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-mocha-abaya-with-banded-cuffs-60-preview",
+          "color": "Mocha",
+          "color_hex": "#765252",
+          "size": "60",
           "active": true
         }
       ]
@@ -346,7 +661,42 @@
           "id": "hols-teal-abaya-with-tonal-detail-preview",
           "color": "Teal",
           "color_hex": "#477976",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-52-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-54-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-56-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-58-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-teal-abaya-with-tonal-detail-60-preview",
+          "color": "Teal",
+          "color_hex": "#477976",
+          "size": "60",
           "active": true
         }
       ]
@@ -381,7 +731,42 @@
           "id": "hols-burgundy-floral-abaya-preview",
           "color": "Burgundy",
           "color_hex": "#681038",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-burgundy-floral-abaya-52-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-burgundy-floral-abaya-54-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-burgundy-floral-abaya-56-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-burgundy-floral-abaya-58-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-burgundy-floral-abaya-60-preview",
+          "color": "Burgundy",
+          "color_hex": "#681038",
+          "size": "60",
           "active": true
         }
       ],
@@ -417,7 +802,42 @@
           "id": "hols-rose-abaya-with-scalloped-cuffs-preview",
           "color": "Rose",
           "color_hex": "#b17a7f",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-52-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-54-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-56-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-58-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-rose-abaya-with-scalloped-cuffs-60-preview",
+          "color": "Rose",
+          "color_hex": "#b17a7f",
+          "size": "60",
           "active": true
         }
       ]
@@ -452,7 +872,42 @@
           "id": "hols-powder-blue-abaya-preview",
           "color": "Powder Blue",
           "color_hex": "#9baec7",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-powder-blue-abaya-52-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-powder-blue-abaya-54-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-powder-blue-abaya-56-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-powder-blue-abaya-58-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-powder-blue-abaya-60-preview",
+          "color": "Powder Blue",
+          "color_hex": "#9baec7",
+          "size": "60",
           "active": true
         }
       ]
@@ -487,7 +942,42 @@
           "id": "hols-mint-layered-abaya-preview",
           "color": "Mint",
           "color_hex": "#b9c8ba",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-mint-layered-abaya-52-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-mint-layered-abaya-54-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-mint-layered-abaya-56-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-mint-layered-abaya-58-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-mint-layered-abaya-60-preview",
+          "color": "Mint",
+          "color_hex": "#b9c8ba",
+          "size": "60",
           "active": true
         }
       ]
@@ -522,7 +1012,42 @@
           "id": "hols-blue-abaya-with-floral-cuffs-preview",
           "color": "Powder Blue",
           "color_hex": "#96a8c3",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-52-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-54-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-56-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-58-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-blue-abaya-with-floral-cuffs-60-preview",
+          "color": "Powder Blue",
+          "color_hex": "#96a8c3",
+          "size": "60",
           "active": true
         }
       ]
@@ -557,7 +1082,42 @@
           "id": "hols-sage-abaya-with-tonal-stitching-preview",
           "color": "Sage",
           "color_hex": "#a0a692",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-52-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-54-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-56-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-58-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-sage-abaya-with-tonal-stitching-60-preview",
+          "color": "Sage",
+          "color_hex": "#a0a692",
+          "size": "60",
           "active": true
         }
       ]
@@ -592,7 +1152,42 @@
           "id": "hols-royal-blue-abaya-preview",
           "color": "Royal Blue",
           "color_hex": "#222f74",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-royal-blue-abaya-52-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-royal-blue-abaya-54-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-royal-blue-abaya-56-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-royal-blue-abaya-58-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-royal-blue-abaya-60-preview",
+          "color": "Royal Blue",
+          "color_hex": "#222f74",
+          "size": "60",
           "active": true
         }
       ],
@@ -628,7 +1223,42 @@
           "id": "hols-fuchsia-embroidered-abaya-preview",
           "color": "Fuchsia",
           "color_hex": "#ab2168",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-fuchsia-embroidered-abaya-52-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-fuchsia-embroidered-abaya-54-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-fuchsia-embroidered-abaya-56-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-fuchsia-embroidered-abaya-58-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-fuchsia-embroidered-abaya-60-preview",
+          "color": "Fuchsia",
+          "color_hex": "#ab2168",
+          "size": "60",
           "active": true
         }
       ]
@@ -663,7 +1293,42 @@
           "id": "hols-black-scattered-floral-abaya-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-scattered-floral-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-scattered-floral-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-scattered-floral-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-scattered-floral-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-scattered-floral-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ]
@@ -698,7 +1363,42 @@
           "id": "hols-sage-pleated-abaya-preview",
           "color": "Sage",
           "color_hex": "#88a092",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-sage-pleated-abaya-52-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-sage-pleated-abaya-54-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-sage-pleated-abaya-56-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-sage-pleated-abaya-58-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-sage-pleated-abaya-60-preview",
+          "color": "Sage",
+          "color_hex": "#88a092",
+          "size": "60",
           "active": true
         }
       ]
@@ -733,7 +1433,42 @@
           "id": "hols-black-hem-embroidery-abaya-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-hem-embroidery-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-hem-embroidery-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-hem-embroidery-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-hem-embroidery-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-hem-embroidery-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ]
@@ -768,7 +1503,42 @@
           "id": "hols-aqua-tiered-abaya-preview",
           "color": "Aqua",
           "color_hex": "#a9cfca",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-aqua-tiered-abaya-52-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-aqua-tiered-abaya-54-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-aqua-tiered-abaya-56-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-aqua-tiered-abaya-58-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-aqua-tiered-abaya-60-preview",
+          "color": "Aqua",
+          "color_hex": "#a9cfca",
+          "size": "60",
           "active": true
         }
       ]
@@ -803,7 +1573,42 @@
           "id": "hols-dove-blue-abaya-preview",
           "color": "Dove Blue",
           "color_hex": "#a6aabb",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-dove-blue-abaya-52-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-dove-blue-abaya-54-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-dove-blue-abaya-56-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-dove-blue-abaya-58-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-dove-blue-abaya-60-preview",
+          "color": "Dove Blue",
+          "color_hex": "#a6aabb",
+          "size": "60",
           "active": true
         }
       ]
@@ -838,7 +1643,42 @@
           "id": "hols-olive-abaya-with-tonal-embroidery-preview",
           "color": "Olive",
           "color_hex": "#939879",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-52-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-54-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-56-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-58-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-olive-abaya-with-tonal-embroidery-60-preview",
+          "color": "Olive",
+          "color_hex": "#939879",
+          "size": "60",
           "active": true
         }
       ]
@@ -873,7 +1713,42 @@
           "id": "hols-blush-abaya-with-floral-panels-preview",
           "color": "Blush",
           "color_hex": "#c6a2a5",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-blush-abaya-with-floral-panels-52-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-blush-abaya-with-floral-panels-54-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-blush-abaya-with-floral-panels-56-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-blush-abaya-with-floral-panels-58-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-blush-abaya-with-floral-panels-60-preview",
+          "color": "Blush",
+          "color_hex": "#c6a2a5",
+          "size": "60",
           "active": true
         }
       ],
@@ -909,7 +1784,42 @@
           "id": "hols-plum-abaya-with-side-detail-preview",
           "color": "Plum",
           "color_hex": "#584054",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-plum-abaya-with-side-detail-52-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-plum-abaya-with-side-detail-54-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-plum-abaya-with-side-detail-56-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-plum-abaya-with-side-detail-58-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-plum-abaya-with-side-detail-60-preview",
+          "color": "Plum",
+          "color_hex": "#584054",
+          "size": "60",
           "active": true
         }
       ]
@@ -944,7 +1854,42 @@
           "id": "hols-lavender-abaya-preview",
           "color": "Lavender",
           "color_hex": "#a397d7",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-lavender-abaya-52-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-lavender-abaya-54-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-lavender-abaya-56-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-lavender-abaya-58-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-lavender-abaya-60-preview",
+          "color": "Lavender",
+          "color_hex": "#a397d7",
+          "size": "60",
           "active": true
         }
       ]
@@ -979,7 +1924,42 @@
           "id": "hols-rust-abaya-with-ornate-cuffs-preview",
           "color": "Rust",
           "color_hex": "#8c4e35",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-52-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-54-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-56-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-58-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-rust-abaya-with-ornate-cuffs-60-preview",
+          "color": "Rust",
+          "color_hex": "#8c4e35",
+          "size": "60",
           "active": true
         }
       ]
@@ -1014,7 +1994,42 @@
           "id": "hols-taupe-abaya-with-tonal-panels-preview",
           "color": "Taupe",
           "color_hex": "#786c5e",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-52-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-54-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-56-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-58-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-taupe-abaya-with-tonal-panels-60-preview",
+          "color": "Taupe",
+          "color_hex": "#786c5e",
+          "size": "60",
           "active": true
         }
       ]
@@ -1049,7 +2064,42 @@
           "id": "hols-deep-plum-abaya-with-contrast-trim-preview",
           "color": "Plum",
           "color_hex": "#51343e",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-52-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-54-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-56-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-58-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-deep-plum-abaya-with-contrast-trim-60-preview",
+          "color": "Plum",
+          "color_hex": "#51343e",
+          "size": "60",
           "active": true
         }
       ]
@@ -1084,7 +2134,42 @@
           "id": "hols-lilac-abaya-with-tonal-detail-preview",
           "color": "Lilac",
           "color_hex": "#a786aa",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-52-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-54-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-56-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-58-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-lilac-abaya-with-tonal-detail-60-preview",
+          "color": "Lilac",
+          "color_hex": "#a786aa",
+          "size": "60",
           "active": true
         }
       ]
@@ -1119,7 +2204,42 @@
           "id": "hols-black-abaya-with-flared-cuffs-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-flared-cuffs-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ]
@@ -1154,7 +2274,42 @@
           "id": "hols-black-abaya-with-silver-trim-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-trim-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-trim-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-trim-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-trim-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-silver-trim-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ]
@@ -1189,7 +2344,42 @@
           "id": "hols-black-and-blush-panel-abaya-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-and-blush-panel-abaya-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-and-blush-panel-abaya-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-and-blush-panel-abaya-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-and-blush-panel-abaya-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-and-blush-panel-abaya-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ]
@@ -1224,7 +2414,42 @@
           "id": "hols-black-abaya-with-fine-piping-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-fine-piping-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-fine-piping-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-fine-piping-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-fine-piping-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-fine-piping-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ]
@@ -1259,7 +2484,42 @@
           "id": "hols-black-abaya-with-mauve-cuffs-preview",
           "color": "Black",
           "color_hex": "#171519",
-          "size": "Size pending",
+          "size": "50",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-52-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "52",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-54-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "54",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-56-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "56",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-58-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "58",
+          "active": true
+        },
+        {
+          "id": "hols-black-abaya-with-mauve-cuffs-60-preview",
+          "color": "Black",
+          "color_hex": "#171519",
+          "size": "60",
           "active": true
         }
       ]

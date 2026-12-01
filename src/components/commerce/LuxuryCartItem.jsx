@@ -19,7 +19,7 @@ export default function LuxuryCartItem({item,onQuantityChange,onRemove}){
     </Link>
     <div className="luxury-cart-item__details">
       <div className="luxury-cart-item__heading"><div><p className="commerce-eyebrow">{product?.categories?.name||'House of Ladies'}</p><h2>{product?<Link to={`/product/${product.id}`}>{product.name}</Link>:'This piece is no longer available'}</h2></div><button className="luxury-cart-item__remove" type="button" onClick={()=>onRemove(item.variant_id)} aria-label={`Remove ${product?.name||'unavailable piece'} from your collection`}><X size={17}/><span>Remove</span></button></div>
-      <p className="luxury-cart-item__variant">{variant?.color||'Colour unavailable'} <span aria-hidden="true">·</span> {variant?.size==='Size pending'?'Size pending':`Size ${variant?.size||'—'}`}</p>
+      <p className="luxury-cart-item__variant">{variant?.color||'Colour unavailable'} <span aria-hidden="true">·</span> Size {variant?.size||'—'}</p>
       <BundleContents items={item.bundle_selection}/><CustomisationNote note={item.customisation_note}/>
       {!variant?.active&&<p className="luxury-cart-item__stock" role="status">This piece is no longer available.</p>}
       <div className="luxury-cart-item__footer"><QuantityEditor value={item.quantity} min={1} max={99} label={`Quantity for ${product?.name||'unavailable piece'}`} onSave={quantity=>onQuantityChange(item.variant_id,quantity)} disabled={!product||!variant?.active||product.status!=='published'}/>{product&&<p className="luxury-cart-item__price"><ProductPrice product={product}/> <span>each</span></p>}</div>

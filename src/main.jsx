@@ -21,6 +21,7 @@ import './styles/dark-theme.css';
 import './styles/hood-sections.css';
 import './styles/hood-card-fixes.css';
 import './styles/hood-campaign.css';
+import './styles/cream-theme.css';
 
 // Preserve old prototype bookmarks while moving to real routes.
 if(['#home','#shop','#admin','#account'].includes(location.hash)){history.replaceState(null,'',location.hash==='#home'?'/':location.hash.slice(1));}

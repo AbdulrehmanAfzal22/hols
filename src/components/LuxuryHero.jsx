@@ -28,7 +28,7 @@ export default function LuxuryHero(){
     <div className="luxury-hero__shade"/>
     <div className="luxury-hero__content">
       <p className="luxury-hero__eyebrow hero-enter hero-enter--one">House of Ladies by Sana Zubair</p>
-      <h1 id="hero-title" className="luxury-hero__title hero-enter hero-enter--two">Dressed for<br/><em>the occasion.</em></h1>
+      <h1 id="hero-title" className="luxury-hero__title hero-enter hero-enter--two">Modest elegance<br/><em>for every occasion.</em></h1>
       <p className="luxury-hero__description hero-enter hero-enter--three">Explore black, coloured and embroidered abayas by Sana Zubair.</p>
       <Link className="luxury-outline-button hero-enter hero-enter--four" to="/shop">Explore the collection <span className="hood-arrow-bubble" aria-hidden="true"><ArrowUpRight size={14}/></span></Link>
     </div>

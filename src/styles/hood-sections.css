@@ -1,4 +1,4 @@
-/* the HOOD — charcoal, warm ivory and champagne from the existing store. */
+/* House of Ladies storefront sections and shared home-page components. */
 .hood-logo{display:block;width:100%;height:100%;object-fit:contain}
 .luxury-header__wordmark{width:94px;height:70px;display:flex;align-items:center;justify-content:center;padding:3px 0}
 .luxury-header__wordmark .hood-logo{width:94px;height:64px}
@@ -55,7 +55,7 @@
 @media(prefers-reduced-motion:reduce){.hood-newsletter__card button{transition:none}}
 
 .admin-sidebar__brand .wordmark .hood-logo{width:84px;height:65px;object-fit:contain}.admin-sidebar.is-collapsed .hood-logo{width:40px;height:42px}
-/* THE HOOD.PK: black + red. */
+/* Shared House of Ladies storefront theme. */
 :root{--accent:#cf1722;--color-bronze:#cf1722;--luxury-bronze:#cf1722}
 .hood-why{padding-top:92px;padding-bottom:92px;background:linear-gradient(100deg,#250b0e,#411015 50%,#200b0d);border:0}
 .hood-why__wave{position:absolute;left:0;width:100%;height:36px;fill:#171717;pointer-events:none}.hood-why__wave--top{top:-1px}.hood-why__wave--bottom{bottom:-1px}

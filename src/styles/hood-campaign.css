@@ -11,10 +11,6 @@
 .home-hero .luxury-hero__title em{color:inherit!important}
 .home-hero .luxury-hero__eyebrow,.home-hero .luxury-hero__description{color:#171717}
 .home-hero .luxury-hero__description{font-size:clamp(14px,1.2vw,17px);line-height:1.8;font-weight:600!important}
-.luxury-header.luxury-header--overlay{color:#171717!important}
-.luxury-header--overlay .hood-logo{filter:brightness(0)}
-.luxury-header.luxury-header--scrolled{background:rgba(23,23,23,.96)!important;color:#fff!important;border-color:rgba(255,255,255,.14)}
-.luxury-header--scrolled .hood-logo{filter:none}
 @media(max-width:760px){.home-hero .luxury-hero__image{width:100%!important;object-position:82% top!important;mask-image:none!important;-webkit-mask-image:none!important}.home-hero .luxury-hero__shade{display:none!important}.home-hero .luxury-hero__content{align-self:end;padding-bottom:105px;padding-top:240px}.home-hero .luxury-hero__title{font-size:clamp(53px,12vw,82px)}.hood-customise h2{font-size:clamp(46px,11vw,66px)}}
 
 /* Full-bleed customisation: crisp artwork over a softly blurred atmospheric layer. */
