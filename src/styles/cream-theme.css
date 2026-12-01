@@ -9,12 +9,17 @@ main :is(h1,h2,h3,h4){color:var(--text-primary)}
 main :is(p,li,dt,dd,label,legend,summary){color:var(--text-secondary)}
 .announcement,.hood-announcement{background:var(--bg-secondary);color:var(--text-primary)}
 
-.luxury-header,.luxury-header--overlay,.luxury-header--scrolled,
-.luxury-nav,.luxury-nav.is-home,.luxury-nav.is-home.is-scrolled{
+.luxury-header,.luxury-header--scrolled,.luxury-nav,.luxury-nav.is-home.is-scrolled{
 	background:rgba(247,244,237,.97)!important;
 	color:var(--text-primary)!important;
 	border-color:var(--border)!important;
 	box-shadow:0 8px 28px rgba(54,45,34,.08);
+}
+.luxury-header--overlay:not(.luxury-header--scrolled),.luxury-nav.is-home:not(.is-scrolled){
+	background:transparent!important;
+	color:var(--text-primary)!important;
+	border-color:transparent!important;
+	box-shadow:none;
 }
 .luxury-header--overlay .hood-logo,.luxury-header--scrolled .hood-logo,.hood-footer .hood-logo{filter:brightness(0)}
 .luxury-header__drawer,.luxury-header__drawer-inner{background:var(--bg-primary);color:var(--text-primary)}
